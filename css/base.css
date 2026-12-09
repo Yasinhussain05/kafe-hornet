@@ -396,3 +396,14 @@ footer a {
     border-radius: 8px;
     margin-top: 15px;
 }
+.button:hover {
+    background-color: #913D20;
+}
+
+.filter-button:not(.active):hover {
+    background-color: #F0E7DC;
+}
+
+.menu-button:hover {
+    background-color: #F0E7DC;
+}

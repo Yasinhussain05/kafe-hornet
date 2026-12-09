@@ -389,3 +389,10 @@ footer a {
         display: flex;
     }
 }
+#booking-confirmation {
+    background-color: #DCE8D5;
+    color: #365B32;
+    padding: 16px;
+    border-radius: 8px;
+    margin-top: 15px;
+}

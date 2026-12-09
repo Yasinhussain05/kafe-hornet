@@ -27,3 +27,14 @@ filterButtons.forEach(function (button) {
         });
     });
 });
+
+const bookingForm = document.querySelector(".booking-form");
+const confirmation = document.querySelector("#booking-confirmation");
+
+if (bookingForm) {
+    bookingForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+        confirmation.hidden = false;
+        bookingForm.reset();
+    });
+}

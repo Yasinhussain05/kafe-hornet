@@ -313,3 +313,69 @@ footer a {
     padding: 3px 8px;
     border-radius: 20px;
 }
+
+.booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 25px;
+}
+
+.booking-form label {
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+    background-color: white;
+    border: 1px solid #DED9D1;
+    border-radius: 8px;
+    padding: 12px;
+    font-family: inherit;
+    font-size: 16px;
+    margin-bottom: 12px;
+    color: #2B2118;
+}
+
+.booking-form button {
+    border: none;
+    cursor: pointer;
+    align-self: flex-start;
+}
+.booking-info {
+    background-color: #F0E7DC;
+    padding: 24px;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+.booking-info h2 {
+    margin-bottom: 15px;
+}
+
+.booking-info ul {
+    padding-left: 20px;
+}
+
+.booking-info li {
+    margin-bottom: 10px;
+}
+@media (min-width: 768px) {
+    .booking-layout {
+        display: flex;
+        align-items: flex-start;
+        gap: 40px;
+    }
+
+    .booking-form {
+        flex: 3;
+        min-width: 0;
+    }
+
+    .booking-info {
+        flex: 2;
+        margin-top: 25px;
+    }
+}
